@@ -1,0 +1,6 @@
+# Public-releases repo: only README.md and this .gitignore are tracked.
+# Release artifacts (.dmg, .tar.gz, latest.json, .sig) are published as
+# GitHub Release assets, not committed to the tree.
+*
+!.gitignore
+!README.md
